@@ -13,7 +13,7 @@
 	{
 		"name": "coatlica_vertshaft",
 		"rules": [
-			["maxSpawnCount", [1]]
+			["maxSpawnCount", [4]]
 		],
 		"def": ["tmx", "coatlica_vertshaft.json"]
 	},
