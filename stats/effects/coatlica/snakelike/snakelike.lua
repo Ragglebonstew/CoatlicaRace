@@ -33,7 +33,7 @@ function update(dt)
 	end
 
 	local isRidingVehicle = mcontroller.anchorState() and world.entityType(mcontroller.anchorState()) == "vehicle"
-	if self.disabled or isRidingVehicle or (not self.transformed and status.statPositive("activeMovementAbilities")) then
+	if self.disabled or isRidingVehicle or (not self.transformed and status.stat("activeMovementAbilities")) >= 1 then
 		killBody()
 		return
 	end
