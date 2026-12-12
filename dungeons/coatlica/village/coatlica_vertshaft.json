@@ -4,7 +4,7 @@
  "layers":[
         {
          "compression":"zlib",
-         "data":"eJzt2EEKgDAMRNEhJ\/E2XtBreEfpVhCkRdHyFrNpFoEw5E9aSYrMgAd4YCIPLDc1W98tyX5Se9PXnEd8tV6Ir\/jKvrKf8Qh\/38wbeCTXyc\/uBfeRe\/AL9y8e4REe4REe4REe+X9+Om\/01kd799TIDHiAB+rHMzgAru\/mMQ==",
+         "data":"eJztl0EOgCAQA5t9ib\/hg37DPxqvJAazuKDLHHqRQ0MzpNYkGSIDGICBRAxsDzXDM9J3l3RUur7hS849XJUbwdW7b3jk+8WXnKM7qcUzvuTs4arVR3BFL9CD3+p9dgo5Z+WKfcROYZfl3aGz\/idXuy++uffRajxH3dd73uvtOUNkAAMwYD\/O4AT21eot",
          "encoding":"base64",
          "height":75,
          "id":1,
@@ -18,7 +18,7 @@
         }, 
         {
          "compression":"zlib",
-         "data":"eJztldEJgDAMRDNKJ3Jkp+oA4q9QWpOeYPIe3Fegh2eOmAFAds5Ffe2n8L\/faYva+c32ePvNbJevd64CX3KO7E0fKFuP8CVn5V7RIy3cuRo50yPtf+AO1si5So9m4EvOkb2p0iN8yZl7pO+RCnxr5HwMpL4LM2Xz9c6j3p4ZAID9mAtLlVAx",
+         "data":"eJztmNEJwCAMRB2lE3XkTtUBir+CTRAvQvIe3JeQo6dHbVsDgOw8TkX7Kfz7nMupnc88zv5b34lnrsLXA77kvHpmut6JsvUIX3JWniurR6ouWevRvirwrZEzPdLuA+\/BvDlXvNdZ4EvOq2emUo\/wJWe+j\/Q9UoFvjZzviSL+fVs64bubk\/dYyxcAoCXkA2mxUjE=",
          "encoding":"base64",
          "height":75,
          "id":2,
@@ -35,58 +35,6 @@
          "id":3,
          "name":"objects",
          "objects":[
-                {
-                 "gid":332,
-                 "height":40,
-                 "id":1,
-                 "name":"",
-                 "opacity":1,
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":40,
-                 "x":72,
-                 "y":144
-                }, 
-                {
-                 "gid":332,
-                 "height":40,
-                 "id":2,
-                 "name":"",
-                 "opacity":1,
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":40,
-                 "x":128,
-                 "y":256
-                }, 
-                {
-                 "gid":332,
-                 "height":40,
-                 "id":3,
-                 "name":"",
-                 "opacity":1,
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":40,
-                 "x":72,
-                 "y":368
-                }, 
-                {
-                 "gid":332,
-                 "height":40,
-                 "id":4,
-                 "name":"",
-                 "opacity":1,
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":40,
-                 "x":128,
-                 "y":480
-                }, 
                 {
                  "gid":696,
                  "height":16,
@@ -201,7 +149,7 @@
                  "type":"",
                  "visible":true,
                  "width":8,
-                 "x":72,
+                 "x":64,
                  "y":144
                 }, 
                 {
@@ -214,7 +162,7 @@
                  "type":"",
                  "visible":true,
                  "width":8,
-                 "x":72,
+                 "x":64,
                  "y":368
                 }, 
                 {
@@ -227,7 +175,7 @@
                  "type":"",
                  "visible":true,
                  "width":8,
-                 "x":160,
+                 "x":168,
                  "y":256
                 }, 
                 {
@@ -240,7 +188,7 @@
                  "type":"",
                  "visible":true,
                  "width":8,
-                 "x":160,
+                 "x":168,
                  "y":480
                 }],
          "opacity":1,

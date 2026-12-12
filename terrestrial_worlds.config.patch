@@ -3,6 +3,34 @@
     {"op" : "test", "path" : "/planetTypes/desert/layers/subsurface/dungeons", "inverse" : true },
 	{"op" : "add", "path" : "/planetTypes/desert/layers/subsurface/dungeons", "value" : [] }
 	],
+	
+	[
+    {"op" : "test", "path" : "/planetTypes/desert/layers/underground3", "inverse" : true },
+	{"op" : "add", "path" : "/planetTypes/desert/layers/underground3", "value" : {"dungeons" : []} }
+	],
+	[
+    {"op" : "test", "path" : "/planetTypes/desert/layers/underground3/dungeons", "inverse" : true },
+	{"op" : "add", "path" : "/planetTypes/desert/layers/underground3/dungeons", "value" : [] }
+	],
+	
+	[
+    {"op" : "test", "path" : "/planetTypes/volcanic/layers/underground2", "inverse" : true },
+	{"op" : "add", "path" : "/planetTypes/volcanic/layers/underground2", "value" : {"dungeons" : []} }
+	],
+	[
+    {"op" : "test", "path" : "/planetTypes/volcanic/layers/underground2/dungeons", "inverse" : true },
+	{"op" : "add", "path" : "/planetTypes/volcanic/layers/underground2/dungeons", "value" : [] }
+	],
+	
+	[
+    {"op" : "test", "path" : "/planetTypes/volcanic/layers/underground3", "inverse" : true },
+	{"op" : "add", "path" : "/planetTypes/volcanic/layers/underground3", "value" : {"dungeons" : []} }
+	],
+	[
+    {"op" : "test", "path" : "/planetTypes/volcanic/layers/underground3/dungeons", "inverse" : true },
+	{"op" : "add", "path" : "/planetTypes/volcanic/layers/underground3/dungeons", "value" : [] }
+	],
+	
 	[
 
 	{
@@ -14,6 +42,21 @@
 	"op" : "add", 
 	"path" : "/planetTypes/desert/layers/subsurface/dungeons/-", 	
 	"value" : [0.5, "coatlica_digsite"] 
+	},
+	{
+	"op" : "add", 
+	"path" : "/planetTypes/desert/layers/underground3/dungeons/-", 	
+	"value" : [0.5, "coatlica_village"]
+	},
+	{
+	"op" : "add", 
+	"path" : "/planetTypes/volcanic/layers/underground2/dungeons/-", 	
+	"value" : [0.5, "coatlica_village"]
+	},
+	{
+	"op" : "add", 
+	"path" : "/planetTypes/volcanic/layers/underground3/dungeons/-", 	
+	"value" : [1.0, "coatlica_village"]
 	}
 	]
 ]

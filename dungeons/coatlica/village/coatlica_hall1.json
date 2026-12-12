@@ -4,7 +4,7 @@
  "layers":[
         {
          "compression":"zlib",
-         "data":"eJzt1DsKACAMBNGQTu9\/YAu7gITET0CmeK2zoKgiogAAV7usornaQHfqRrZjz4h2szuiXW+Dt+3l\/VZ1T7yrn7rV\/zKAfQOu4g9z",
+         "data":"eJztlUEKwCAMBIM3Jf9\/by8GJLCtFGtbmEMQouzAMmAxs8LQAQ7gAA7gwIkD9aHZzVNs9ab18X7mexc7FzmRMcONnGCPk\/N9ETdnZabaqX7qTe5Vn1\/gzri1w+O3ufwddIAD9vsODud2DiY=",
          "encoding":"base64",
          "height":30,
          "id":2,
@@ -18,7 +18,7 @@
         }, 
         {
          "compression":"zlib",
-         "data":"eJxjYBgFo2AUjIJRQAzghGIuJMyJBRMrjy6Oz050cwnZQS7GZi8ut1ED4LKXHoBe9oyCgQW8A2gnKXmPGnkbBnCZSUo5RYwZo3loFIyC4QEAUQUETQ==",
+         "data":"eJztzkEKACAIBVFdFnT\/67Zyl9KHIIR54CbEyQwAAFRcePdiXxF3ssbt7quuN+2uD91oDmHmYYY4IbuZ9ZR\/ZU0A1tYGyosCPQ==",
          "encoding":"base64",
          "height":30,
          "id":1,
@@ -40,6 +40,7 @@
                  "height":16,
                  "id":1,
                  "name":"",
+                 "opacity":1,
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -52,6 +53,7 @@
                  "height":16,
                  "id":2,
                  "name":"",
+                 "opacity":1,
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -64,6 +66,7 @@
                  "height":16,
                  "id":4,
                  "name":"",
+                 "opacity":1,
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -76,6 +79,7 @@
                  "height":16,
                  "id":5,
                  "name":"",
+                 "opacity":1,
                  "rotation":0,
                  "type":"",
                  "visible":true,
@@ -90,10 +94,10 @@
          "y":0
         }],
  "nextlayerid":4,
- "nextobjectid":6,
+ "nextobjectid":7,
  "orientation":"orthogonal",
  "renderorder":"right-down",
- "tiledversion":"1.11.2",
+ "tiledversion":"1.12.2",
  "tileheight":8,
  "tilesets":[
         {

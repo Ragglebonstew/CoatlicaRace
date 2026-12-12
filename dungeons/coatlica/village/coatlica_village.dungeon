@@ -3,7 +3,7 @@
 		"name": "coatlica_village",
 		"species": "coatlica",
 		"rules": [],
-		"anchor": ["coatlica_vertshaft"],
+		"anchor": ["coatlica_entrance"],
 		"gravity": 80,
 		"maxRadius": 10000,
 		"maxParts": 100,
@@ -11,11 +11,27 @@
 	},
 	"parts": [
 	{
+		"name": "coatlica_entrance",
+		"rules": [
+			["maxSpawnCount", [1]],
+			[ "doNotConnectToPart", [ "coatlica_house", "coatlica_house2", "coatlica_library", "coatlica_shrineentrance", "coatlica_end1", "coatlica_hall1" ] ]
+		],
+		"def": ["tmx", "coatlica_entrance.json"]
+	},
+	{
 		"name": "coatlica_vertshaft",
 		"rules": [
-			["maxSpawnCount", [4]]
+			["maxSpawnCount", [3]],
+			[ "doNotConnectToPart", [ "coatlica_vertshaft", "coatlica_library" ] ]
 		],
 		"def": ["tmx", "coatlica_vertshaft.json"]
+	},
+	{
+		"name": "coatlica_library",
+		"rules": [
+			["maxSpawnCount", [2]]
+		],
+		"def": ["tmx", "coatlica_library.json"]
 	},
 	{
 		"name": "coatlica_house",
@@ -25,11 +41,66 @@
 		"def": ["tmx", "coatlica_house.json"]
 	},
 	{
+		"name": "coatlica_house2",
+		"rules": [
+			["maxSpawnCount", [3]]
+		],
+		"def": ["tmx", "coatlica_house2.json"]
+	},
+	{
+		"name": "coatlica_kitchen",
+		"rules": [
+			["maxSpawnCount", [2]]
+		],
+		"def": ["tmx", "coatlica_kitchen.json"]
+	},
+	{
+		"name": "coatlica_shrineentrance",
+		"rules": [
+			["maxSpawnCount", [1]]
+		],
+		"def": ["tmx", "coatlica_shrineentrance.json"]
+	},
+	{
 		"name": "coatlica_hall1",
 		"rules": [
-			["maxSpawnCount", [10]]
+			[ "ignorePartMaximumRule" ],
+			["maxSpawnCount", [10]],
+			[ "doNotConnectToPart", [ "coatlica_hall1" ] ]
 		],
 		"def": ["tmx", "coatlica_hall1.json"]
+	},
+	{
+		"name": "coatlica_hall2",
+		"rules": [
+			["maxSpawnCount", [5]],
+			[ "doNotConnectToPart", [ "coatlica_hall2" ] ]
+		],
+		"def": ["tmx", "coatlica_hall2.json"]
+	},
+	{
+		"name": "coatlica_hall3",
+		"rules": [
+			["maxSpawnCount", [5]],
+			[ "doNotConnectToPart", [ "coatlica_hall3" ] ]
+		],
+		"def": ["tmx", "coatlica_hall3.json"]
+	},
+	{
+		"name": "coatlica_hallup",
+		"rules": [
+			["maxSpawnCount", [2]],
+			[ "doNotConnectToPart", [ "coatlica_hallup" ] ]
+		],
+		"def": ["tmx", "coatlica_hallup.json"]
+	},
+	{
+		"name": "coatlica_end1",
+		"rules": [
+			[ "ignorePartMaximumRule" ],
+			["maxSpawnCount", [5]]
+		],
+		"def": ["tmx", "coatlica_end1.json"]
 	}
 	]
 }
