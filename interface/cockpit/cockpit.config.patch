@@ -1,0 +1,12 @@
+[
+[
+    { "op": "test", "path": "/displayDungeons" }, // make sure it exists before adding into it
+    { "op": "add", "path": "/displayDungeons/coatlica_village", "value": {
+        "name": "Coatlica Village", "description": "A hidden village of the Coatlica people.", "icon": "/dungeons/coatlica/village/villageicon.png"
+    } }
+],
+[
+    { "op": "test", "path": "/planetSearch_ignore" }, // make sure it exists before adding into it
+    { "op": "add", "path": "/planetSearch_ignore/dungeons/-", "value": "coatlica_digsite" }
+]
+]
