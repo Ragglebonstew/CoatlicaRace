@@ -1,32 +1,32 @@
 { "compressionlevel":-1,
- "height":45,
+ "height":75,
  "infinite":false,
  "layers":[
         {
          "compression":"zlib",
-         "data":"eJztmdENwyAMRBGTsE3WyhBeoytktv4UCVUumKRwcBDpFD798JGD4J07\/dbyc+CU53LurNVsjBpzMIiBNT6hgnnEPtewRt5DkSTjkft8h1eTJOOUeWbWyPtSJJ+3xjyKt1vw5pgZ+5tjnpU3t35LzEhvh0ayMKN6jGJGe7vF3GnMMuB3uyWzDOTtHsyymLd\/7cNYvV3ah6Fr\/jdzaR\/myZgt+zAmb0tFVjH12ZJVfsGsYvJ2TVaha+6dVZ6Q2fLPgMnb1qxC19w7q9D1os5VTN62ZhW6ZuS5aqb7qydZ9a2ZWO9mVSp07a2zKr27Ogaou2dWzdxfrc\/BcLfhyZkZeXPMrLwaM+P6tTAz85aY0bVt7TnYHnCP5+AN\/Vzccg==",
+         "data":"eJztmtENgzAMRK1Mwjb960wdImt0BWbrR4tEqYPjqMSJfUgnkPiBx511IklEjwSBQScPEHOsRA+tIvHheC0Vis5pOxYFL2\/+0nDaWN0Y5d21V3+1sOKUd9d7XlE5bayejPLnzPHykMcrWJ3xsn7fEVmVeEVkdTavJF6z5nG5SDW8rN99Jl4puGp4ZQd57MUrO8ljD16br5BHmVep3yOPv7ykfm+diZHyKPX7FFwlVt766r95ZUWfsH7mmfpECi5tn0Ae9X3C+hvP1CdScGn7BPKo7xPW33imPpGCq+X\/BPqqrk+U2K\/vdXJRUf9PrApGXphp+wQjqtXMnFr7hMCqeN\/6PXv3if1eCmafBTFrme5YtfQJxo9hWB39tVSseR+5RGIl8QKrel5gVecvaV7diIiT5wxKvEqd4DOvvuR9Xil5gZWOJXwFVldkFL4CK\/hqggxG6Q1g1Y0V1jrACr6ynVfI4IHVyX8GsEJnQGcYoF9Z98ARBFZgBV8hgzPNKsx2sPqzr477GdAZwAq+6jvbkcEGVtH3M2g6w70gsPplJcn6u44gsNKzar0fTRIr6+eDwAAeoGoGL\/YEmGI=",
          "encoding":"base64",
-         "height":45,
+         "height":75,
          "id":1,
          "name":"back",
          "opacity":0.5,
          "type":"tilelayer",
          "visible":true,
-         "width":60,
+         "width":75,
          "x":0,
          "y":0
         }, 
         {
          "compression":"zlib",
-         "data":"eJztmcENgDAMAz0KozIZUzEA4sEPlBSQwMmdlAHsnFpEJYBzFmkeHfcu9wxTYipkPZgGMlfZc0TFPWczqxG43QPc\/uYsy94t2VmDDH84t7\/KrALc2bP7N4mT22+B23E3uO0Jbsfd4LYnuB13g9ue4HbcDW57gttxN7jd75+B6\/vVaOYK71dPMsuUbOZKkLkH7LkHnfd8NSpIt7wAasYG7eDoGw==",
+         "data":"eJztmm0KwkAMBXOUnsgzebKeqgeQBRWkH5vEhLKbGcgvqdDpe82CigDcyyrytE7lZ9buf1FMdU8fFoMv8qX3Sb5s+fszxmWgj35fSY9kKuijz9eo+1G7\/7Wzde5\/9D7e5UuK48nXiH2Mokofo6CPub7oI32kj3nQx3xfUhj2Y64v9iN9pI950Md8X1IY9mOuL\/ZjXB9X5VTN13vUnmZwZvV1MKKdkT0F+frxcXDN6Wez+3J+91SuMn3N6CrL16yuMnzN7Cra1+yuIn1VcNVQ\/Ffg62I7mSquGlpXF9eXcdUDV7giV3RwFHhf2V31zgzsQn2ucIWHyPcV4MoDucJVBpwZ4nLFmcHuCnBlgVzhKgNyZfPEbxM2V97cAa48kCtcZUCucOXNTJvHyZCrvaveAK4i393kau\/jyhUAyDC8ABpIIrQ=",
          "encoding":"base64",
-         "height":45,
+         "height":75,
          "id":2,
          "name":"front",
          "opacity":1,
          "type":"tilelayer",
          "visible":true,
-         "width":60,
+         "width":75,
          "x":0,
          "y":0
         }, 
@@ -45,7 +45,7 @@
                  "type":"",
                  "visible":true,
                  "width":8,
-                 "x":432,
+                 "x":400,
                  "y":296
                 }, 
                 {
@@ -58,7 +58,7 @@
                  "type":"",
                  "visible":true,
                  "width":8,
-                 "x":264,
+                 "x":232,
                  "y":144
                 }, 
                 {
@@ -71,7 +71,7 @@
                  "type":"",
                  "visible":true,
                  "width":8,
-                 "x":184,
+                 "x":152,
                  "y":72
                 }, 
                 {
@@ -84,7 +84,7 @@
                  "type":"",
                  "visible":true,
                  "width":8,
-                 "x":376,
+                 "x":344,
                  "y":256
                 }, 
                 {
@@ -97,7 +97,7 @@
                  "type":"",
                  "visible":true,
                  "width":8,
-                 "x":320,
+                 "x":288,
                  "y":200
                 }, 
                 {
@@ -110,47 +110,60 @@
                  "type":"",
                  "visible":true,
                  "width":8,
-                 "x":464,
-                 "y":312
+                 "x":424,
+                 "y":536
                 }, 
                 {
-                 "gid":853,
+                 "gid":13,
                  "height":8,
-                 "id":19,
+                 "id":26,
                  "name":"",
                  "opacity":1,
                  "rotation":0,
                  "type":"",
                  "visible":true,
                  "width":8,
-                 "x":80,
-                 "y":24
+                 "x":528,
+                 "y":424
                 }, 
                 {
-                 "gid":853,
-                 "height":8,
-                 "id":20,
-                 "name":"",
-                 "opacity":1,
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":8,
-                 "x":32,
-                 "y":64
-                }, 
-                {
-                 "gid":2147484716,
+                 "gid":2147484233,
                  "height":56,
-                 "id":21,
+                 "id":22,
                  "name":"",
                  "opacity":1,
                  "rotation":0,
                  "type":"",
                  "visible":true,
                  "width":32,
-                 "x":48,
+                 "x":16,
                  "y":88
+                }, 
+                {
+                 "gid":5,
+                 "height":8,
+                 "id":24,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":8,
+                 "x":48,
+                 "y":24
+                }, 
+                {
+                 "gid":5,
+                 "height":8,
+                 "id":25,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":8,
+                 "x":0,
+                 "y":64
                 }],
          "opacity":1,
          "type":"objectgroup",
@@ -159,7 +172,7 @@
          "y":0
         }],
  "nextlayerid":4,
- "nextobjectid":22,
+ "nextobjectid":27,
  "orientation":"orthogonal",
  "renderorder":"right-down",
  "tiledversion":"1.12.2",
@@ -184,17 +197,9 @@
         {
          "firstgid":391,
          "source":"..\/..\/..\/..\/..\/assets\/packed\/tilesets\/packed\/objects-by-category\/light.json"
-        }, 
-        {
-         "firstgid":849,
-         "source":"..\/..\/..\/..\/..\/..\/..\/..\/.local\/share\/Steam\/steamapps\/common\/Starbound\/assets\/packed\/tilesets\/packed\/miscellaneous.json"
-        }, 
-        {
-         "firstgid":873,
-         "source":"..\/..\/..\/..\/..\/..\/..\/..\/.local\/share\/Steam\/steamapps\/common\/Starbound\/assets\/packed\/tilesets\/packed\/objects-by-category\/light.json"
         }],
  "tilewidth":8,
  "type":"map",
  "version":1.1,
- "width":60
+ "width":75
 }

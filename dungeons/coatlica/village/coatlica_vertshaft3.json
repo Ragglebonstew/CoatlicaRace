@@ -36,32 +36,6 @@
          "name":"objects",
          "objects":[
                 {
-                 "gid":332,
-                 "height":40,
-                 "id":1,
-                 "name":"",
-                 "opacity":1,
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":40,
-                 "x":72,
-                 "y":144
-                }, 
-                {
-                 "gid":332,
-                 "height":40,
-                 "id":2,
-                 "name":"",
-                 "opacity":1,
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":40,
-                 "x":128,
-                 "y":256
-                }, 
-                {
                  "gid":696,
                  "height":16,
                  "id":7,
@@ -166,9 +140,9 @@
                  "y":256
                 }, 
                 {
-                 "gid":864,
+                 "gid":16,
                  "height":8,
-                 "id":19,
+                 "id":20,
                  "name":"",
                  "opacity":1,
                  "rotation":0,
@@ -185,7 +159,7 @@
          "y":0
         }],
  "nextlayerid":4,
- "nextobjectid":20,
+ "nextobjectid":21,
  "orientation":"orthogonal",
  "renderorder":"right-down",
  "tiledversion":"1.12.2",
@@ -210,10 +184,6 @@
         {
          "firstgid":391,
          "source":"..\/..\/..\/..\/..\/assets\/packed\/tilesets\/packed\/objects-by-category\/light.json"
-        }, 
-        {
-         "firstgid":849,
-         "source":"..\/..\/..\/..\/..\/..\/..\/..\/.local\/share\/Steam\/steamapps\/common\/Starbound\/assets\/packed\/tilesets\/packed\/miscellaneous.json"
         }],
  "tilewidth":8,
  "type":"map",

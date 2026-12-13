@@ -49,9 +49,9 @@
                  "y":48
                 }, 
                 {
-                 "gid":2147484413,
-                 "height":14,
-                 "id":8,
+                 "gid":2147484303,
+                 "height":16,
+                 "id":10,
                  "name":"",
                  "opacity":1,
                  "properties":
@@ -76,7 +76,7 @@
          "y":0
         }],
  "nextlayerid":4,
- "nextobjectid":9,
+ "nextobjectid":11,
  "orientation":"orthogonal",
  "renderorder":"right-down",
  "tiledversion":"1.12.2",
@@ -92,11 +92,7 @@
         }, 
         {
          "firstgid":483,
-         "source":"..\/..\/..\/..\/..\/..\/..\/..\/.local\/share\/Steam\/steamapps\/common\/Starbound\/assets\/packed\/tilesets\/packed\/objects-by-race\/glitch.json"
-        }, 
-        {
-         "firstgid":709,
-         "source":"..\/..\/..\/..\/..\/..\/..\/..\/.local\/share\/Steam\/steamapps\/common\/Starbound\/assets\/packed\/tilesets\/packed\/objects-by-category\/storage.json"
+         "source":"..\/..\/..\/..\/..\/assets\/packed\/tilesets\/packed\/objects-by-race\/glitch.json"
         }],
  "tilewidth":8,
  "type":"map",

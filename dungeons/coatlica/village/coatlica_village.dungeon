@@ -14,7 +14,7 @@
 		"name": "coatlica_entrance",
 		"rules": [
 			["maxSpawnCount", [1]],
-			[ "doNotConnectToPart", [ "coatlica_house", "coatlica_house2", "coatlica_library", "coatlica_shrineentrance", "coatlica_end1", "coatlica_hall1" ] ]
+			[ "doNotConnectToPart", [ "coatlica_library", "coatlica_shrineentrance", "coatlica_end1", "coatlica_hall1", "coatlica_vertshaft" ] ]
 		],
 		"def": ["tmx", "coatlica_entrance.json"]
 	},
@@ -60,6 +60,13 @@
 			["maxSpawnCount", [1]]
 		],
 		"def": ["tmx", "coatlica_shrineentrance.json"]
+	},
+	{
+		"name": "coatlica_shrine",
+		"rules": [
+			["maxSpawnCount", [1]]
+		],
+		"def": ["tmx", "coatlica_shrine.json"]
 	},
 	{
 		"name": "coatlica_hall1",

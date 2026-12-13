@@ -4,7 +4,7 @@
  "layers":[
         {
          "compression":"zlib",
-         "data":"eJztk8ENgCAMRZGb2i3cy3mc1ZMjGBMaTdNCwYKJ4fCjkfa\/+lO8c8539Qx+ugObryMtex9spGVe0nou861YnSZbyVfy5864WilzjmmVdSzzWkzqJXEPY9HMS3esxV1+m3FrXim\/c9vkbH2XUryxst4yV8+\/57Jz+0u5WJviTkEQnrQfmD4I4nxyuOgDpB\/Pnn1gxKVez378hjNwM5bmLP0D5UozfsHV7tXYUF9wkXkC2ewFhQ==",
+         "data":"eJztk0EKgDAMBIueKnmRJ1\/sUzz7HBEaKCGpaU0jSA+LYpOduKRTCGEaGhn8dAfOuY+07NVIWuYtreeRqVSnyVbylfy5M65WypxjWmVdyrwXk3pJ3M1YNPPWHfO4y28z9ua18gfXJ2fru\/TEi531lrnP\/Hstu7a\/lYu1T9wlCdKT9gPTB0mcTw0XfYD041neB0Zc6pX34zecgZuxNWfpHyhXmvELrnavoqO+4CLzAkl0gYI=",
          "encoding":"base64",
          "height":30,
          "id":2,
@@ -18,7 +18,7 @@
         }, 
         {
          "compression":"zlib",
-         "data":"eJztk1EOgCAIhtG36hhdtlN1oE7RfHARQ0TF5pr\/9m+J6BdMAKam\/qvD97GWfTkba5lB0j2WZ3A\/cP6+PTnhG68lxVxaN9dzidmiXM81fakRrTvFtRbteYpLffq3W9+3htuqUq61RuTi\/V7c2v0\/caW3n5ulkln7os6SukeSK4iHmEVJ8Z4UQ5trxZVikwus8HwtIHtlZj13JpibYXwnNuVxce6\/pNyoGz\/Hn\/0=",
+         "data":"eJztkzEOwCAIRTHt0g49UO8\/O\/c4jUMTShBBsTGNP\/kLIk+IAExN\/VfX0sda9ulkLTNJquN5B88D50fDW7HSvcj0zc3ci0lVmrlmLjWifee43qIzz3Gpj\/Xt1v+t4bbKyvXWiFx83otbe\/4nrvT3S7tk2bUv+rT0PZKCIR6EfCszVysYcr24UmxygRXerw1k78yul+4kczuMa2JTHhfn3iXlProBPydFig==",
          "encoding":"base64",
          "height":30,
          "id":1,
@@ -127,7 +127,7 @@
                  "y":224
                 }, 
                 {
-                 "gid":795,
+                 "gid":1131,
                  "height":40,
                  "id":9,
                  "name":"",
@@ -140,7 +140,7 @@
                  "y":160
                 }, 
                 {
-                 "gid":761,
+                 "gid":1097,
                  "height":24,
                  "id":10,
                  "name":"",
@@ -153,7 +153,7 @@
                  "y":160
                 }, 
                 {
-                 "gid":744,
+                 "gid":1080,
                  "height":36,
                  "id":11,
                  "name":"",
@@ -166,7 +166,7 @@
                  "y":160
                 }, 
                 {
-                 "gid":2147484384,
+                 "gid":2147484720,
                  "height":40,
                  "id":12,
                  "name":"",
@@ -179,72 +179,7 @@
                  "y":160
                 }, 
                 {
-                 "gid":1019,
-                 "height":17,
-                 "id":14,
-                 "name":"",
-                 "opacity":1,
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":17,
-                 "x":160,
-                 "y":104
-                }, 
-                {
-                 "gid":1019,
-                 "height":17,
-                 "id":15,
-                 "name":"",
-                 "opacity":1,
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":17,
-                 "x":112,
-                 "y":104
-                }, 
-                {
-                 "gid":1019,
-                 "height":17,
-                 "id":16,
-                 "name":"",
-                 "opacity":1,
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":17,
-                 "x":48,
-                 "y":104
-                }, 
-                {
-                 "gid":1024,
-                 "height":24,
-                 "id":17,
-                 "name":"",
-                 "opacity":1,
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":16,
-                 "x":176,
-                 "y":104
-                }, 
-                {
-                 "gid":1024,
-                 "height":24,
-                 "id":18,
-                 "name":"",
-                 "opacity":1,
-                 "rotation":0,
-                 "type":"",
-                 "visible":true,
-                 "width":16,
-                 "x":144,
-                 "y":104
-                }, 
-                {
-                 "gid":2548,
+                 "gid":2654,
                  "height":8,
                  "id":21,
                  "name":"",
@@ -255,6 +190,71 @@
                  "width":8,
                  "x":128,
                  "y":72
+                }, 
+                {
+                 "gid":247,
+                 "height":17,
+                 "id":24,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":17,
+                 "x":160,
+                 "y":104
+                }, 
+                {
+                 "gid":247,
+                 "height":17,
+                 "id":25,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":17,
+                 "x":112,
+                 "y":104
+                }, 
+                {
+                 "gid":247,
+                 "height":17,
+                 "id":26,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":17,
+                 "x":48,
+                 "y":104
+                }, 
+                {
+                 "gid":252,
+                 "height":24,
+                 "id":27,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":16,
+                 "x":144,
+                 "y":104
+                }, 
+                {
+                 "gid":252,
+                 "height":24,
+                 "id":28,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":16,
+                 "x":176,
+                 "y":104
                 }],
          "opacity":1,
          "type":"objectgroup",
@@ -263,7 +263,7 @@
          "y":0
         }],
  "nextlayerid":4,
- "nextobjectid":24,
+ "nextobjectid":29,
  "orientation":"orthogonal",
  "renderorder":"right-down",
  "tiledversion":"1.12.2",
@@ -278,28 +278,20 @@
          "source":"..\/..\/..\/..\/..\/assets\/packed\/tilesets\/packed\/objects-by-category\/light.json"
         }, 
         {
-         "firstgid":483,
+         "firstgid":819,
          "source":"..\/..\/..\/..\/..\/assets\/packed\/tilesets\/packed\/materials.json"
         }, 
         {
-         "firstgid":680,
+         "firstgid":1016,
          "source":"..\/..\/..\/..\/..\/assets\/packed\/tilesets\/packed\/supports.json"
         }, 
         {
-         "firstgid":717,
+         "firstgid":1053,
          "source":"..\/..\/..\/..\/..\/assets\/packed\/tilesets\/packed\/objects-by-category\/crafting.json"
         }, 
         {
-         "firstgid":797,
-         "source":"..\/..\/..\/..\/..\/..\/..\/..\/.local\/share\/Steam\/steamapps\/common\/Starbound\/assets\/packed\/tilesets\/packed\/objects-by-category\/light.json"
-        }, 
-        {
-         "firstgid":1255,
+         "firstgid":1361,
          "source":"..\/..\/..\/..\/..\/assets\/packed\/tilesets\/packed\/objects-by-category\/decorative.json"
-        }, 
-        {
-         "firstgid":2696,
-         "source":"..\/..\/..\/..\/..\/..\/..\/..\/.local\/share\/Steam\/steamapps\/common\/Starbound\/assets\/packed\/tilesets\/packed\/materials.json"
         }],
  "tilewidth":8,
  "type":"map",

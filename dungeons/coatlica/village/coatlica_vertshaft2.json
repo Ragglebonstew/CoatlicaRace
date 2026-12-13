@@ -192,9 +192,9 @@
                  "y":368
                 }, 
                 {
-                 "gid":864,
+                 "gid":16,
                  "height":8,
-                 "id":20,
+                 "id":23,
                  "name":"",
                  "opacity":1,
                  "rotation":0,
@@ -211,7 +211,7 @@
          "y":0
         }],
  "nextlayerid":4,
- "nextobjectid":23,
+ "nextobjectid":24,
  "orientation":"orthogonal",
  "renderorder":"right-down",
  "tiledversion":"1.12.2",
@@ -236,10 +236,6 @@
         {
          "firstgid":391,
          "source":"..\/..\/..\/..\/..\/assets\/packed\/tilesets\/packed\/objects-by-category\/light.json"
-        }, 
-        {
-         "firstgid":849,
-         "source":"..\/..\/..\/..\/..\/..\/..\/..\/.local\/share\/Steam\/steamapps\/common\/Starbound\/assets\/packed\/tilesets\/packed\/miscellaneous.json"
         }],
  "tilewidth":8,
  "type":"map",
