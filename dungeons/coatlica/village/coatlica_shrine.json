@@ -4,7 +4,7 @@
  "layers":[
         {
          "compression":"zlib",
-         "data":"eJxjYmBgYBrFo2EwmgZG08BoGiAqDXQwEY9fMUIwKXqw2Qkzh9aYEjvjmLCzSbWbVP3k2gtTO2rvaDjTOl3REw+EvaN1x2gYjKYBhiEfBgDLeAKZ",
+         "data":"eJzt2NsNwyAMBVBEF+wS2SMTMWMViUTIbcP1AyNaf9zPSpwYjGlOKeVIfIPYA7EHfnQPbA99ZhvC26\/xk5kVa3uGa63Zj6x2Zuu63+p2l9Z7ZIWz3FivFLC25cNvZ1nRnkrX2zhE3mqGMqBuomi9SKy9GqPEWwTm8EZ9Yz\/H+V2tX1n0N86cpMzOTbt+q56OzvrSO5rOz\/Ruld7LGm8BrZb1RcyaOUXipVbjua5rPr0SN9c70oqavbweVsTs4fW09swjvF\/e5u5vcWrWhHsfTXyLs2p1Y4LrO\/s\/ltHv\/fxHeQG7rNHr",
          "encoding":"base64",
          "height":30,
          "id":2,
@@ -12,13 +12,13 @@
          "opacity":0.5,
          "type":"tilelayer",
          "visible":true,
-         "width":30,
+         "width":60,
          "x":0,
          "y":0
         }, 
         {
          "compression":"zlib",
-         "data":"eJxjYBgFo2AUjIJRQCzoYCIev2KEYFL0YAMwc4gBMLXk6CHXTkoAveyh1G5GEsRBYoxUsBdmDi47iFVLLXvxiY3aiz2c0fMjPfBA2DsKRsEoYBjSAACC51gx",
+         "data":"eJztmGEOgyAMRkl2wV3Ce+zoCwmazgn2Ky1S7Uu+n1RewIqkFARBcE+Wl1488DTflTzfNxiPniuoa8knJzmA7sMy782DA\/XN8bCviesWZPx+7FWu3P7S49pwZkfTF30Xe9g7n0XTtTy\/28EKix4XvvPw1PVF+tpZj7urb6Pm9L6S1Nw9+aJjjtaZ+10Vnpn\/zs\/c+Wuc5ZAxR66d\/4A\/ewx1HuVLXTXhOkuQ1rVytXYW7glTV0tntN4oVytnsJ8PdbVwbtWp3TVdAXXWSOUZU90dSs\/KlncEySlfV0rnEw==",
          "encoding":"base64",
          "height":30,
          "id":1,
@@ -26,7 +26,7 @@
          "opacity":1,
          "type":"tilelayer",
          "visible":true,
-         "width":30,
+         "width":60,
          "x":0,
          "y":0
         }, 
@@ -45,8 +45,8 @@
                  "type":"",
                  "visible":true,
                  "width":8,
-                 "x":48,
-                 "y":144
+                 "x":40,
+                 "y":136
                 }, 
                 {
                  "gid":330,
@@ -58,8 +58,8 @@
                  "type":"",
                  "visible":true,
                  "width":8,
-                 "x":200,
-                 "y":144
+                 "x":192,
+                 "y":136
                 }, 
                 {
                  "gid":330,
@@ -72,7 +72,7 @@
                  "visible":true,
                  "width":8,
                  "x":144,
-                 "y":144
+                 "y":136
                 }, 
                 {
                  "gid":330,
@@ -84,8 +84,8 @@
                  "type":"",
                  "visible":true,
                  "width":8,
-                 "x":96,
-                 "y":144
+                 "x":88,
+                 "y":136
                 }, 
                 {
                  "height":8,
@@ -110,7 +110,29 @@
                  "y":136
                 }, 
                 {
-                 "gid":2147484342,
+                 "height":8,
+                 "id":15,
+                 "name":"",
+                 "opacity":1,
+                 "properties":
+                    {
+                     "npc":"coatlica",
+                     "typeName":"ritualmaster"
+                    },
+                 "propertytypes":
+                    {
+                     "npc":"string",
+                     "typeName":"string"
+                    },
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":8,
+                 "x":224,
+                 "y":136
+                }, 
+                {
+                 "gid":2147484664,
                  "height":46,
                  "id":9,
                  "name":"",
@@ -119,7 +141,7 @@
                  "type":"",
                  "visible":true,
                  "width":24,
-                 "x":168,
+                 "x":160,
                  "y":160
                 }, 
                 {
@@ -133,7 +155,137 @@
                  "visible":true,
                  "width":8,
                  "x":0,
-                 "y":160
+                 "y":216
+                }, 
+                {
+                 "gid":330,
+                 "height":16,
+                 "id":13,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":8,
+                 "x":248,
+                 "y":136
+                }, 
+                {
+                 "gid":330,
+                 "height":16,
+                 "id":14,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":8,
+                 "x":296,
+                 "y":136
+                }, 
+                {
+                 "gid":1213,
+                 "height":32,
+                 "id":16,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":24,
+                 "x":160,
+                 "y":112
+                }, 
+                {
+                 "gid":1212,
+                 "height":32,
+                 "id":17,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":24,
+                 "x":264,
+                 "y":144
+                }, 
+                {
+                 "gid":1212,
+                 "height":32,
+                 "id":18,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":24,
+                 "x":56,
+                 "y":144
+                }, 
+                {
+                 "gid":1359,
+                 "height":40,
+                 "id":19,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":40,
+                 "x":312,
+                 "y":216
+                }, 
+                {
+                 "gid":2147485473,
+                 "height":16,
+                 "id":20,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":16,
+                 "x":384,
+                 "y":216
+                }, 
+                {
+                 "gid":2147485755,
+                 "height":40,
+                 "id":21,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":32,
+                 "x":400,
+                 "y":216
+                }, 
+                {
+                 "gid":2147485755,
+                 "height":40,
+                 "id":22,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":32,
+                 "x":352,
+                 "y":216
+                }, 
+                {
+                 "gid":2285,
+                 "height":16,
+                 "id":23,
+                 "name":"",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"",
+                 "visible":true,
+                 "width":40,
+                 "x":368,
+                 "y":168
                 }],
          "opacity":1,
          "type":"objectgroup",
@@ -142,7 +294,7 @@
          "y":0
         }],
  "nextlayerid":4,
- "nextobjectid":11,
+ "nextobjectid":24,
  "orientation":"orthogonal",
  "renderorder":"right-down",
  "tiledversion":"1.12.2",
@@ -157,15 +309,27 @@
          "source":"..\/..\/..\/..\/..\/assets\/packed\/tilesets\/packed\/objects-by-category\/light.json"
         }, 
         {
-         "firstgid":483,
+         "firstgid":819,
          "source":"..\/..\/..\/..\/..\/assets\/packed\/tilesets\/packed\/materials.json"
         }, 
         {
-         "firstgid":694,
+         "firstgid":1016,
          "source":"..\/..\/..\/tilesets\/coatlica\/furniture.json"
+        }, 
+        {
+         "firstgid":1017,
+         "source":"..\/..\/..\/..\/..\/assets\/packed\/tilesets\/packed\/objects-by-race\/avian.json"
+        }, 
+        {
+         "firstgid":1322,
+         "source":"..\/..\/..\/..\/..\/assets\/packed\/tilesets\/packed\/objects-by-category\/door.json"
+        }, 
+        {
+         "firstgid":1454,
+         "source":"..\/..\/..\/..\/..\/assets\/packed\/tilesets\/packed\/objects-by-category\/decorative.json"
         }],
  "tilewidth":8,
  "type":"map",
  "version":1.1,
- "width":30
+ "width":60
 }
