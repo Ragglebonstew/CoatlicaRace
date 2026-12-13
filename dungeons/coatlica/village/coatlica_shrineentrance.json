@@ -244,9 +244,9 @@
                  "y":480
                 }, 
                 {
-                 "gid":1184,
+                 "gid":1271,
                  "height":24,
-                 "id":24,
+                 "id":25,
                  "name":"",
                  "opacity":1,
                  "rotation":0,
@@ -263,7 +263,7 @@
          "y":0
         }],
  "nextlayerid":4,
- "nextobjectid":25,
+ "nextobjectid":26,
  "orientation":"orthogonal",
  "renderorder":"right-down",
  "tiledversion":"1.12.2",
@@ -290,8 +290,8 @@
          "source":"..\/..\/..\/..\/..\/assets\/packed\/tilesets\/packed\/objects-by-category\/light.json"
         }, 
         {
-         "firstgid":849,
-         "source":"..\/..\/..\/..\/..\/..\/..\/..\/.local\/share\/Steam\/steamapps\/common\/Starbound\/assets\/packed\/tilesets\/packed\/objects-by-category\/decorative.json"
+         "firstgid":1185,
+         "source":"..\/..\/..\/..\/..\/assets\/packed\/tilesets\/packed\/objects-by-race\/avian.json"
         }],
  "tilewidth":8,
  "type":"map",
